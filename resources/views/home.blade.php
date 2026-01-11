@@ -2,93 +2,113 @@
 
 @section('content')
 
-<div class="container text-center">
-
-```
-<!-- Kartu Informasi Rumah Sakit -->
-<div class="card mb-4 border-primary shadow-sm">
-    <div class="card-header bg-primary text-white text-start">
-        Informasi Rumah Sakit
-    </div>
-    <div class="card-body text-start">
-        <div class="row align-items-center">
-            <!-- Kolom Kiri: Informasi -->
-            <div class="col-md-8">
-                <p><strong>Nama Rumah Sakit:</strong> Rumah Sakit Universitas Hang Tuah Pekanbaru</p>
-                <p><strong>Alamat:</strong> Jl. Mustafa Sari No. 05, Tangkerang Selatan Pekanbaru</p>
-                <p><strong>Nomor Telepon:</strong> (0761) 123456</p>
-                <p><strong>Email:</strong> info@rsuhtp.com</p>
-            </div>
-            <!-- Kolom Kanan: Gambar -->
-            <div class="col-md-4 text-center">
-                <img src= "{{ asset('img/rumahsakit.jpg') }}"
-                     class="img-fluid rounded shadow-sm border border-2 border-primary" 
-                     alt="Rumah Sakit" width="350" height="250"
-                     onerror="this.onerror=null; this.src='https://via.placeholder.com/350x250?text=Gambar+Tidak+Ditemukan';">
-            </div>
-        </div>
-    </div>
+{{-- HERO SECTION --}}
+<div class="py-5 mb-5 text-center"
+     style="background: linear-gradient(135deg, #7c3aed, #db2777); color:white;">
+  <div class="container">
+    <h1 class="fw-bold mb-2">SISTEM PENERIMAAN SISWA BARU</h1>
+    <h4 class="fw-light mb-3">SMK JAYA PEKANBARU</h4>
+    <p class="mb-4">Tahun Ajaran 2025 / 2026</p>
+    <button class="btn btn-light fw-bold px-4 py-2 rounded-pill shadow">
+      Daftar Sekarang
+    </button>
+  </div>
 </div>
 
-<!-- Kartu Menu Utama -->
-<div class="row text-center g-4">
+<div class="container">
+
+  {{-- INFORMASI SEKOLAH --}}
+  <div class="card shadow-lg mb-5 border-0">
+    <div class="card-header text-white text-center"
+         style="background: linear-gradient(135deg, #8b5cf6, #ec4899);">
+      <h5 class="mb-0">📘 Informasi Sekolah</h5>
+    </div>
+    <div class="card-body row text-center text-md-start">
+      <div class="col-md-6 mb-3 mb-md-0">
+        <p><b>Nama Sekolah</b><br>SMK Jaya Pekanbaru</p>
+        <p><b>Alamat</b><br>Jl. Pendidikan No.10 Pekanbaru</p>
+      </div>
+      <div class="col-md-6">
+        <p><b>Tahun Ajaran</b><br>2025 / 2026</p>
+        <p><b>Kontak Panitia</b><br>0812-xxxx-xxxx</p>
+      </div>
+    </div>
+  </div>
+
+  {{-- MENU UTAMA --}}
+  <h4 class="text-center fw-bold mb-4"
+      style="color:#7c3aed;">Menu Utama</h4>
+
+  <div class="row g-4 mb-5 text-center">
+
+    {{-- PENDAFTARAN --}}
     <div class="col-md-3">
-        <div class="card shadow-sm border-0 h-100">
-            <div class="card-body">
-                <h5 class="card-title"><i class="bi bi-person-plus"></i> Pendaftaran Pasien</h5>
-                <p>Formulir pendaftaran pasien baru dan lama.</p>
-                <a href="#" class="btn btn-primary">Lihat Formulir</a>
-            </div>
+      <div class="card h-100 border-0 shadow-sm">
+        <div class="card-body py-4">
+          <h2 class="mb-3">📝</h2>
+          <h6 class="fw-bold">Pendaftaran</h6>
+          <p class="text-muted small">Formulir calon siswa baru</p>
+          <button class="btn btn-outline-dark w-100 rounded-pill">
+            Daftar
+          </button>
         </div>
+      </div>
     </div>
 
+    {{-- UPLOAD --}}
     <div class="col-md-3">
-        <div class="card shadow-sm border-0 h-100">
-            <div class="card-body">
-                <h5 class="card-title"><i class="bi bi-calendar2-week"></i> Jadwal Dokter</h5>
-                <p>Informasi lengkap mengenai jadwal praktik dokter.</p>
-                <a href="{{ route('jadwal-dokter.index') }}" class="btn btn-success">Lihat Jadwal</a>
-            </div>
+      <div class="card h-100 border-0 shadow-sm">
+        <div class="card-body py-4">
+          <h2 class="mb-3">📂</h2>
+          <h6 class="fw-bold">Upload Berkas</h6>
+          <p class="text-muted small">Ijazah, SKL, Raport</p>
+          <button class="btn btn-outline-secondary w-100 rounded-pill">
+            Upload
+          </button>
         </div>
+      </div>
     </div>
 
+    {{-- PENGUMUMAN --}}
     <div class="col-md-3">
-        <div class="card shadow-sm border-0 h-100">
-            <div class="card-body">
-                <h5 class="card-title"><i class="bi bi-hospital"></i> Informasi Tempat Tidur</h5>
-                <p>Ketersediaan dan status kamar pasien.</p>
-                <a href="#" class="btn btn-success">Lihat Ketersediaan</a>
-            </div>
+      <div class="card h-100 border-0 shadow-sm">
+        <div class="card-body py-4">
+          <h2 class="mb-3">📢</h2>
+          <h6 class="fw-bold">Pengumuman</h6>
+          <p class="text-muted small">Hasil seleksi siswa</p>
+          <button class="btn btn-outline-warning w-100 rounded-pill">
+            Lihat
+          </button>
         </div>
+      </div>
     </div>
 
+    {{-- ADMIN --}}
     <div class="col-md-3">
-        <div class="card shadow-sm border-0 h-100">
-            <div class="card-body">
-                <h5 class="card-title"><i class="bi bi-file-earmark-medical"></i> Rekam Medis</h5>
-                <p>Akses data rekam medis pasien (butuh login).</p>
-                <a href="{{ route('rekam_medis.index') }}" class="btn btn-danger">Akses Rekam Medis</a>
-            </div>
+      <div class="card h-100 border-0 shadow-sm">
+        <div class="card-body py-4">
+          <h2 class="mb-3">🔐</h2>
+          <h6 class="fw-bold">Admin</h6>
+          <p class="text-muted small">Login pengelola PSB</p>
+          <button class="btn btn-outline-danger w-100 rounded-pill">
+            Login
+          </button>
         </div>
+      </div>
     </div>
+
+  </div>
+
 </div>
 
-<!-- Kontak & Lokasi -->
-<div class="row mt-5">
-    <div class="col-md-6 text-start">
-        <h5><i class="bi bi-telephone"></i> Hubungi Kami</h5>
-        <p>Jika Anda memerlukan bantuan, hubungi kami di:</p>
-        <p><strong>Telepon:</strong> (0761) 123456</p>
-        <p><strong>Email:</strong> info@rsuhtp.com</p>
-        <p><strong>Jam Operasional:</strong> 24 Jam</p>
-    </div>
-    <div class="col-md-6">
-        <h5><i class="bi bi-geo-alt"></i> Lokasi Kami</h5>
-        <iframe src="https://www.google.com/maps?q=Universitas+Hang+Tuah+Pekanbaru&output=embed" 
-                width="100%" height="250" style="border:0;" allowfullscreen></iframe>
-    </div>
-</div>
-```
+{{-- FOOTER --}}
+<footer class="text-white text-center py-3"
+        style="background: linear-gradient(135deg, #312e81, #831843);">
+  <small>
+    © 2025 SMK Jaya Pekanbaru | Sistem Penerimaan Siswa Baru
+  </small>
+</footer>
 
-</div>
 @endsection
+
+
